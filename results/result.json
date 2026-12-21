@@ -1,0 +1,17 @@
+{
+ "name": "wsl_elr",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.894,
+ "chance": 0.7973,
+ "first10_loss": 2.42683,
+ "last10_loss": -6.72632,
+ "gpu_h": 0.041,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 07:35",
+ "notes": "ELR (Liu et al. 2020): cross entropy + lambda log(1 - <p, t>), t = EMA of predictions (beta 0.7, lambda 3); actual label noise 0.391; 4000 steps; seed 777"
+}
